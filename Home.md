@@ -1,0 +1,5 @@
+This application was developed for Android apps testing. It monitors for applications, installed on your device, which are in error state - CRASH or ANR. If this happens, application notifies you about new error in notification bar and creates an error report file with stacktrace/device info in phone memory, inside Bug Radar folder. After that you can simply send error report via email by clicking the notification. It also allows to choose what app(s) to monitor.
+
+This application can be helpful not only for testers but for alpha/beta users as well. It allows to send error report to specified email address. It will always run in the background (after device restarts as well) and you'll not miss any bug in your app even being on the go.
+
+https://play.google.com/store/apps/details?id=com.error.hunter
